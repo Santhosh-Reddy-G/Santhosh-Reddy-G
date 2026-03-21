@@ -9,7 +9,6 @@
   <a href="https://github.com/Santhosh-Reddy-G?tab=followers">
     <img src="https://img.shields.io/github/followers/Santhosh-Reddy-G?label=Followers&style=flat-square&color=6E40C9" />
   </a>
-  <img src="https://img.shields.io/badge/IIT%20Tirupati-CSE%20%7C%20CGPA%3A%208.31-0EA5E9?style=flat-square" />
 </p>
 
 ---
