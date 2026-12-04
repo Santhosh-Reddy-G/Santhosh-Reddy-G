@@ -32,7 +32,7 @@ I'm a final-year Computer Science student at **IIT Tirupati**. I like understand
 
 <img src="./assets/h-stack.svg" width="100%" alt="Toolbox"/>
 
-<img src="./assets/stack.svg" width="100%" alt="Languages, ML and agent libraries, web and app frameworks, and platforms I use"/>
+<img src="./assets/stack.svg?v=2" width="100%" alt="Languages, ML and agent libraries, vision and data tools, web, app and game frameworks, systems and security, and platforms I use"/>
 
 <img src="./assets/h-more.svg" width="100%" alt="Beyond the code"/>
 
