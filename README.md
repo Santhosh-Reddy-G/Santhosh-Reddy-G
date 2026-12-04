@@ -18,6 +18,7 @@ I'm a final-year Computer Science student at **IIT Tirupati**. I like understand
 <p align="center">
   <a href="https://github.com/Santhosh-Reddy-G/Coalition_Market"><img src="./assets/c-coalition.svg" width="49%" alt="Coalition Market"/></a>
   <a href="https://github.com/Santhosh-Reddy-G/BTP_Red_Teaming"><img src="./assets/c-btp.svg" width="49%" alt="Agent Privacy Red-Teaming"/></a>
+  <a href="https://github.com/Santhosh-Reddy-G/CSS_FaceAuth"><img src="./assets/c-faceauth.svg" width="49%" alt="CSS FaceAuth"/></a>
   <img src="./assets/c-forgecc.svg" width="49%" alt="ForgeCC compiler"/>
   <img src="./assets/c-coa.svg" width="49%" alt="Cache of Clans simulator"/>
   <img src="./assets/c-walker.svg" width="49%" alt="Humanoid Walker"/>
