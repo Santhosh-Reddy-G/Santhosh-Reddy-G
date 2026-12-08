@@ -19,6 +19,7 @@ I'm a final-year Computer Science student at **IIT Tirupati**. I like understand
   <a href="https://github.com/Santhosh-Reddy-G/Coalition_Market"><img src="./assets/c-coalition.svg" width="49%" alt="Coalition Market"/></a>
   <a href="https://github.com/Santhosh-Reddy-G/BTP_Red_Teaming"><img src="./assets/c-btp.svg" width="49%" alt="Agent Privacy Red-Teaming"/></a>
   <a href="https://github.com/Santhosh-Reddy-G/CSS_FaceAuth"><img src="./assets/c-faceauth.svg" width="49%" alt="CSS FaceAuth"/></a>
+  <a href="https://github.com/Santhosh-Reddy-G/Auth_Guard"><img src="./assets/c-authguard.svg" width="49%" alt="AuthGuard"/></a>
   <img src="./assets/c-forgecc.svg" width="49%" alt="ForgeCC compiler"/>
   <img src="./assets/c-coa.svg" width="49%" alt="Cache of Clans simulator"/>
   <img src="./assets/c-walker.svg" width="49%" alt="Humanoid Walker"/>
@@ -32,7 +33,7 @@ I'm a final-year Computer Science student at **IIT Tirupati**. I like understand
 
 <img src="./assets/h-stack.svg" width="100%" alt="Toolbox"/>
 
-<img src="./assets/stack.svg?v=2" width="100%" alt="Languages, ML and agent libraries, vision and data tools, web, app and game frameworks, systems and security, and platforms I use"/>
+<img src="./assets/stack.svg?v=3" width="100%" alt="Languages, ML and agent libraries, vision and data tools, web, app and game frameworks, systems and security, and platforms I use"/>
 
 <img src="./assets/h-more.svg" width="100%" alt="Beyond the code"/>
 
